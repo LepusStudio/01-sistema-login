@@ -41,12 +41,6 @@ Tela de Login ──► Menu Principal ──► Jogo ──► Personalização
 
 ```text
 01-sistema-login/
-├── .settings/
-│   ├── README.md
-│   ├── org.eclipse.core.resources.prefs
-│   ├── org.eclipse.jdt.core.prefs
-│   └── org.eclipse.m2e.core.prefs
-│
 ├── assets/
 │   ├── README.md
 │   ├── fonte.fnt
@@ -95,12 +89,7 @@ Tela de Login ──► Menu Principal ──► Jogo ──► Personalização
 │   ├── videos/
 │   └── README.md
 │
-├── target/
-│   └── classes/
-│
-├── .classpath
 ├── .gitignore
-├── .project
 ├── README.md
 ├── build.gradle
 └── pom.xml
